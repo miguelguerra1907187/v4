@@ -1,0 +1,29 @@
+# FILL - known item descriptions (description corrector + short version)
+# One per line:   NMFC | DESCRIPTION | SHORT
+#   NMFC  = base without the sub, e.g. 48580 (optional)
+#   SHORT = what FILL types in the ERP (optional; empty = types the description)
+# FILL types only letters A-Z in CAPITALS (no numbers, dashes, commas, accents or symbols).
+# Lines that start with # are ignored. If this file has lines, ONLY this file is used.
+# Keep this file in the same folder as forcemenu.ps1.
+# New descriptions (not in this list) show up in the daily FILL log (fill_registro) as + NEW.
+#
+# --------
+59420  | HAND SANITIZERS NOI LTD QTY             | HAND SANITIZER
+59420  | CREAMS LOTIONS MOISTURIZERS OR OILS N   | CREAMS
+49260  | LIMITED QUANTITY SANITIZING WIPES       | SANITIZING WIPES
+49260  | CLOTHS TOWELS OR WIPES                  | CLOTHS
+43955  | ALCOHOLS NOI LTD QTY                    | ALCOHOLS
+48580  | CLEANING SCOURING OR WASHING SOLUTIONS  | CLEANING SOLUTIONS
+158880 | SOAP DISPENSERS                         | SOAP DISPENSERS
+178690 | STANDS NOI                              | STANDS
+153900 | PAPER GOODS OR ARTICLES NOI SEE NOTES              | PAPER GOODS
+150560 | PAPER PAPERBOARD FIBERBOARD OR PULPBOARD NOI       | PAPERBOARD
+179180 | STATIONERY PENS PENCILS NOI SEE NOTE               | PENS PENCILS
+156600 | PLASTIC OR RUBBER OTHER THAN EXPANDED CRATES DRUMS | PLASTIC CRATES
+63360  | TOASTERS IN                                        | TOASTERS
+62560  | MIXERS OR                                          | MIXERS
+52900  | COOKWARE STEEL IN P CF                             | COOKWARE
+62057  | FRYERS DEEP                                        | FRYERS
+25840  | ROASTERS                                           | ROASTERS
+121400 | FREEZERS ICE                                       | FREEZERS
+61700  | ELECTRICAL APPLIANCES IN                           | ELECTRICAL APPLIANCES
